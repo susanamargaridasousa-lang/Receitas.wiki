@@ -11,3 +11,4 @@
 ## Pull requests
 - Cada receita entra no `main` por pull request.
 - O PR só é integrado depois de revisto e aprovado por outra pessoa.
+
